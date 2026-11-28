@@ -1,9 +1,9 @@
 terraform {
   backend "s3" {
-    bucket         = "itkannadigaru-infra-statefile-backup"
-    key            = "itkannadigaru/1-network/terraform.tfstate"
-    region         = "us-west-2"
-    dynamodb_table = "itkannadigaru-terraform-locks"
+    bucket         = "ecommerce-infra-statefile-backup"
+    key            = "ecommerce/1-network/terraform.tfstate"
+    region         = "ap-south-1"
+    dynamodb_table = "ecommerce-terraform-locks"
     encrypt        = true
   }
 }
