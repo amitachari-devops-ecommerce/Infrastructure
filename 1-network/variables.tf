@@ -5,10 +5,10 @@ variable "project" {
 
 variable "vpc_cidr" {
   type    = string
-  default = "172.16.0.0/24"
+  default = "172.16.0.0/16"
 }
 
 variable "azs" {
   type    = list(string)
-  default = ["ap-south-1a", "ap-south-2b"]
+  default = ["ap-south-1a", "ap-south-1b"]
 }
