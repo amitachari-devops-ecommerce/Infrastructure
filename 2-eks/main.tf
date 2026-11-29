@@ -1,5 +1,5 @@
 locals {
-  vpc_id             = data.terraform_remote_state.network.outputs.vpc_id
+  vpc_id             = data.terraform_remote_state.network.outputs.vpc_id 
   private_subnet_ids = data.terraform_remote_state.network.outputs.private_subnet_ids
   public_subnet_ids  = data.terraform_remote_state.network.outputs.public_subnet_ids
 }
@@ -28,9 +28,9 @@ module "eks" {
     default = {
       name           = "${var.project}-ng"
       instance_types = ["t3.medium"]
-      min_size       = 3
+      min_size       = 1
       max_size       = 5
-      desired_size   = 3
+      desired_size   = 2
 
       subnet_ids = local.private_subnet_ids
 
